@@ -38,6 +38,6 @@ python app.py
 
 ## Luu y
 
-- App nay chi nen dung cho cac tac vu hop le, duoc phep, va do chinh ban kiem soat.
+- App này chỉ nên dùng cho các tác vụ hợp lệ, được phép hoặc do chính bạn kiểm soát.
 - Trong luc ghi, thao tac tren chinh cua so app co the cung bi ghi vao macro.
 - Neu chay tren may co quyen han UAC cao hon cua so Python, co the can mo app bang cung muc quyen de nhan su kien day du.
